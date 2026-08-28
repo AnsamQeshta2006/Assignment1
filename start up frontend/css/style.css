@@ -1,0 +1,46 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:root{
+    font-size: 62.5;
+}
+body{
+    font-family: 'Courier New', Courier, monospace;
+}
+form input{
+    outline: none;
+}
+
+.parent{
+    background: darkblue;
+    padding: 20px;
+    height: 500px;
+    display: grid;
+    grid-template-columns: repeat(3,auto);
+    grid-template-rows: repeat(3,auto);
+    row-gap: 10px;
+    column-gap: 10px;
+grid-template-areas: "header header header"  "nav main sidebar"  "nav main sidebar" "footer footer footer";
+
+}
+.parent div{
+   background-color: gold;
+}
+.parent .child_1{
+   grid-area: header;
+}
+.parent .child_2{
+   grid-area: nav;
+}
+.parent .child_3{
+    grid-area: main;
+}
+.parent .child_4{
+   grid-area:sidebar;
+}
+.parent .child_5{
+    grid-area: footer;
+   
+}
